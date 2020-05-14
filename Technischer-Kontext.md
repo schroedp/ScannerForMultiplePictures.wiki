@@ -1,0 +1,1 @@
+tbd - Entscheidung für Library für Zugriff auf Scanner steht noch aus
