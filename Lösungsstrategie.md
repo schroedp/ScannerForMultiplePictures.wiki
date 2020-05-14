@@ -1,9 +1,12 @@
+tbd!
+
+
 ### Inhalt.
 Kurzer Überblick über die grundlegenden Entscheidungen und Lösungsansätze, die Entwurf und Implementierung des Systems prägen. Hierzu gehören:
-•	Technologieentscheidungen <br/>
-•	Entscheidungen über die Top-Level-Zerlegung des Systems, beispielsweise die Verwendung gesamthaft prägender Entwurfs- oder Architekturmuster,<br/>
-•	Entscheidungen zur Erreichung der wichtigsten Qualitätsanforderungen sowie<br/>
-•	relevante organisatorische Entscheidungen, beispielsweise für bestimmte Entwicklungsprozesse oder Delegation bestimmter Aufgaben an andere Stakeholder.<br/>
+- Technologieentscheidungen <br/>
+- Entscheidungen über die Top-Level-Zerlegung des Systems, beispielsweise die Verwendung gesamthaft prägender Entwurfs- oder Architekturmuster,<br/>
+- Entscheidungen zur Erreichung der wichtigsten Qualitätsanforderungen sowie<br/>
+- relevante organisatorische Entscheidungen, beispielsweise für bestimmte Entwicklungsprozesse oder Delegation bestimmter Aufgaben an andere Stakeholder.<br/>
 ### Motivation.
 Diese wichtigen Entscheidungen bilden wesentliche „Eckpfeiler“ der Architektur. Von ihnen hängen viele weitere Entscheidungen oder Implementierungsregeln ab.
 ### Form.
