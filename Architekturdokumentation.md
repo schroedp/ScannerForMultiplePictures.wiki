@@ -1,6 +1,4 @@
-## Einführung und Ziele
-Die Software soll dem Benutzer ermöglichen schnell und effizient Bilder zu digitalisieren.
-Um nicht mehr jedes Bild einzeln scannen zu müssen, ermöglicht die Software ein automatisiertes Erkennen von mehreren Bildern und speichert diese als getrennt Bilddateien ab. 
+
 ## Aufgabenstellung
 Bei Einlage von mehreren Bilddateien in den Scanner soll die Software diese zu eigenen Bilddateien extrahieren und abspeichern. Optionen werden über die GUI verwaltet.
 
