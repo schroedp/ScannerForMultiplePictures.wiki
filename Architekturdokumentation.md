@@ -16,4 +16,12 @@ Userstories:
 | Ablauf  | 1.	Der User startet das Programm <br/>2. Die verfügbaren Scanner werden im System gesucht<br/>3. Die verfügbaren Scanner werden über das Dropdown auswählbar gemacht<br/>4.	Eventuell zuvor gewählte Daten werden wieder zur Verfügung gestellt  |
 
 
+| Name              | Expertenmodus  |
+| ----------------- | ------------- |
+| Kurzbeschreibung  | Über die GUI wird eine Checkbox „Expertenmodus“ zur Verfügung stellt. Wird diese angewählt stehen zusätzlich folgende Werte zur Auswahl:<br/>- Bildqualität<br/>- Speicherort<br/>- Bildqualität<br/>- Farbformat<br/>-	Farbtiefe<br/>  |
+| Akteur  | Benutzer  |
+| Eingehende Informationen  | Boolean Wert für Checkbox  |
+| Ergebnisse  | Die zusätzlichen Felder stehen zur Verfügung bzw. verschwinden  |
+| Nachbedingung  | - |
+| Ablauf  | 1. Der User wählt die Checkbox an <br/>2. Zusätzliche Felder werden angezeigt<br/>3. Beim Start Button werden diese in die Bearbeitung miteinbezogen  |
 
