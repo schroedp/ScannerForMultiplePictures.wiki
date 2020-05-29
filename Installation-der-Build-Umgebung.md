@@ -33,9 +33,9 @@ pacman -S git
 pacman -S meson
 ```
 
-### 8. Installation von make toolchain
+### 8. Installation von make toolchain -> ALLES installieren
 ```
-pacman -S base-devel gcc vim pkg-config
+pacman -S base-devel gcc vim pkg-config-
 ```
 
 ### 9. Bauen von Libinsane
