@@ -57,6 +57,21 @@ pacman -S mingw-w64-x86_64-python-pillow
 
 ### 11. Testen der Installation:
 #### 11.1 test skript kopieren
+```python
+import gi
+gi.require_version("Libinsane", "1.0")
+
+from gi.repository import Libinsane
+
+print("It lives!")
+
+api = Libinsane.Api.new_safebet()
+
+print(api.list_devices(Libinsane.DeviceLocations.ANY))
+
+```
+
+
 #### 11.2 Test skript ausführen
 ```
 python test.py
