@@ -56,7 +56,7 @@ pacman -S mingw-w64-x86_64-python-pillow
 ```
 
 ### 11. Testen der Installation:
-#### 11.1 test skript kopieren
+#### 11.1 Testskript ins home-Verzeichnis kopieren
 ```python
 import gi
 gi.require_version("Libinsane", "1.0")
