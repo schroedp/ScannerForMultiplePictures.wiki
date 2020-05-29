@@ -8,7 +8,7 @@
 pacman -Syu
 ```
 
-### 4. Installation von Libinsane 64 Bit
+### 4. Installation von Libinsane Dependencies
 ```
 pacman -S \
         make \
