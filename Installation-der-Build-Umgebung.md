@@ -1,14 +1,12 @@
 ### 1. Installation von MSYS2: http://repo.msys2.org/distrib/x86_64/msys2-x86_64-20190524.exe
 
-### 2. Msys2 64 Bit-Version starten. 
-**WICHTIG, sonst erkennt make das falsche target os und baut libinsane nicht.**
+### 2. "MSYS2 MinGW 64-bit" über Startmenü starten:
+**WICHTIG 64 bit Version, sonst erkennt make das falsche target os und baut libinsane nicht.**
 
 ### 3.Update von pacman 
 ```
 pacman -Syu
 ```
-
-
 
 ### 4. Installation von Libinsane 64 Bit
 ```
