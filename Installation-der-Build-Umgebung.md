@@ -1,5 +1,4 @@
-### 1. Installation von MSYS2: 
-<br/>
+### 1. Installation von MSYS2: <br/>
 http://repo.msys2.org/distrib/x86_64/msys2-x86_64-20190524.exe
 
 ### 2. "MSYS2 MinGW 64-bit" über Startmenü starten:
