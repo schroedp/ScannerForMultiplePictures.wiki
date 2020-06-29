@@ -15,4 +15,9 @@ Dieser extrahiert aus dem gescannten Bild je nach Scan x einzelne Bilddateien un
 
 <br/>
 
+Das ergeben sich folgende Klassendiagramme: <br/>
+![Klassendiagramm](https://user-images.githubusercontent.com/43875688/86027992-a3a6c180-ba31-11ea-85f3-dfe88a8a70ab.png)
+
+
+
 ![WhatsApp Image 2020-06-25 at 15 48 28](https://user-images.githubusercontent.com/43875688/86008260-cc6e8d00-ba18-11ea-9b9c-5c0139316b0f.jpeg)
