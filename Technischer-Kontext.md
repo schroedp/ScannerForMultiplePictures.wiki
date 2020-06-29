@@ -6,7 +6,7 @@ Die GUI, dem Extractor und der Scanner API:
 Die GUI arbeitet als Vermittler zwischen der Scanner API und dem Extractor.
 Dort können die Parameter für den Scanvorgang eingestellt werden und werden dann an den angewählten Scanner übergeben.
 
-##Scanner API
+## Scanner API
 Die Scan API übermittelt die in der GUI gesetzten Parameter direkt an den Scanner und speichert nach erfolgreichem Scanvorgang das entstandene Bild auf dem Dateisystem ab.
 
 ## Extractor
