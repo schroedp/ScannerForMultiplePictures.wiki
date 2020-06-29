@@ -1,5 +1,5 @@
-<br/>
 ![WhatsApp Image 2020-06-25 at 15 48 28](https://user-images.githubusercontent.com/43875688/86008260-cc6e8d00-ba18-11ea-9b9c-5c0139316b0f.jpeg)
+
 <br/>
 Die Software selbst besteht aus drei Komponenten:
 
