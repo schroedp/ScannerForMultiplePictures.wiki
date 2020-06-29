@@ -6,7 +6,7 @@ Userstories:
 
 | Name              | Starten des Programms  |
 | ----------------- | ------------- |
-| Kurzbeschreibung  | Bei Starten des Programms sollen dem User über eine GUI folgende Auswahlmöglichkeiten zur                        Verfügung stehen:<br/>- Auswahl der verfügbaren Scanner<br/>- Speicherort<br/>- Bildqualität<br/>- Möglichkeit in den Expertenmodus zu gelangen<br/>- Start Button zum Scan-Beginn<br/>  |
+| Kurzbeschreibung  | Bei Starten des Programms sollen dem User über eine GUI folgende Auswahlmöglichkeiten zur                        Verfügung stehen:<br/>- Auswahl der verfügbaren Scanner<br/>- Speicherort<br/>- Möglichkeit in den Expertenmodus zu gelangen<br/>- Start Button zum Scan-Beginn<br/>  |
 | Akteur  | Benutzer  |
 | Eingehende Informationen  | -  |
 | Ergebnisse  | Die GUI steht zur Verfügung und der User kann die Auswahlfelder bearbeiten </br>Die verfügbaren Scanner sind auswählbereit  |
@@ -17,7 +17,7 @@ Userstories:
 
 | Name              | Expertenmodus  |
 | ----------------- | ------------- |
-| Kurzbeschreibung  | Über die GUI wird eine Checkbox „Expertenmodus“ zur Verfügung stellt. Wird diese angewählt stehen zusätzlich folgende Werte zur Auswahl:<br/>- Bildqualität<br/>- Speicherort<br/>- Bildqualität<br/>- Farbformat<br/>-	Farbtiefe<br/>  |
+| Kurzbeschreibung  | Über die GUI wird eine Checkbox „Expertenmodus“ zur Verfügung stellt. Wird diese angewählt stehen zusätzlich folgende Werte zur Auswahl:<br/>- Helligkeit<br/>- Bildqualität<br/>- Farbformat<br/>- Kontrast<br/>  |
 | Akteur  | Benutzer  |
 | Eingehende Informationen  | Boolean Wert für Checkbox  |
 | Ergebnisse  | Die zusätzlichen Felder stehen zur Verfügung bzw. verschwinden  |
